@@ -3,7 +3,7 @@ from typing import List, Dict, Optional, Annotated
 # // added it to git hub
 class Patient(BaseModel):
 
-    name: Annotated[str, Field(max_length=50, title='Name of the patient', description='Give the name of the patient in less than 50 chars', examples=['rishav', 'Amit'])]
+    name: Annotated[str, Field(max_length=50, title='Name of the patient', description='Give the name of the patient in less than 50 chars', examples=['rishav', 'nikita'])]
     email: EmailStr
     linkedin_url: AnyUrl
     age: int = Field(gt=0, lt=120)
